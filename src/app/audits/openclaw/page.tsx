@@ -5,9 +5,9 @@ import { Footer } from "@/components/Footer";
 import { openclawAudit } from "@/lib/audits/openclaw";
 
 export const metadata: Metadata = {
-    title: "OpenClaw Audit — 180K Stars, 2080 Violations, Score Zero",
+    title: "OpenClaw Audit — 2080 Violations, Score Zero",
     description:
-        "We ran Rigour quality gates against OpenClaw, the most popular AI agent with 180K GitHub stars. 2,080 violations. Score: 0/100. Full interactive audit report with AST analysis, security scanning, and context drift detection.",
+        "We ran Rigour quality gates against OpenClaw, an open-source AI agent. 2,080 violations. Score: 0/100. Full interactive audit report with AST analysis, security scanning, and context drift detection.",
     keywords: [
         "OpenClaw audit",
         "OpenClaw code quality",
@@ -22,27 +22,25 @@ export const metadata: Metadata = {
         "God files",
         "AI coding agents",
         "code quality gates",
-        "OpenAI acqui-hire",
-        "Peter Steinberger",
         "agentic engineering",
         "AI technical debt",
     ],
-    authors: [{ name: "Ashutosh Kumar", url: "https://rigour.run" }],
+    authors: [{ name: "Ashutosh Singh", url: "https://rigour.run" }],
     creator: "Rigour Labs",
     publisher: "Rigour Labs",
     alternates: {
         canonical: "https://rigour.run/audits/openclaw",
     },
     openGraph: {
-        title: "OpenClaw Audit: 180K Stars. 2,080 Violations. Score: Zero.",
+        title: "OpenClaw Audit: 2,080 Violations. Score: Zero.",
         description:
-            "We ran Rigour quality gates against the most popular AI agent on GitHub. The scan took 3.9 seconds. The result: 2,080 violations, 520 God files, 1,819 complexity violations, 7 security flags. Full interactive report.",
+            "We ran Rigour quality gates against OpenClaw, an open-source AI agent. The scan took 3.9 seconds. The result: 2,080 violations, 520 God files, 1,819 complexity violations, 7 security flags. Full interactive report.",
         url: "https://rigour.run/audits/openclaw",
         siteName: "Rigour Labs",
         locale: "en_US",
         type: "article",
         publishedTime: "2026-02-17T00:00:00.000Z",
-        authors: ["Ashutosh Kumar"],
+        authors: ["Ashutosh Singh"],
         tags: [
             "OpenClaw",
             "code quality",
@@ -55,9 +53,9 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         site: "@rigour_labs",
         creator: "@rigour_labs",
-        title: "OpenClaw Audit: 180K Stars. 2,080 Violations. Score: Zero.",
+        title: "OpenClaw Audit: 2,080 Violations. Score: Zero.",
         description:
-            "We ran quality gates against the most popular AI agent. 2,080 violations. 7 security flags. Full interactive report.",
+            "We ran quality gates against OpenClaw, an open-source AI agent. 2,080 violations. 7 security flags. Full interactive report.",
     },
     robots: {
         index: true,
@@ -77,12 +75,12 @@ const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     headline:
-        "OpenClaw Audit: 180K Stars, 2080 Violations, Score Zero — Full Quality Gate Report",
+        "OpenClaw Audit: 2080 Violations, Score Zero — Full Quality Gate Report",
     description:
         "A comprehensive quality gate audit of the OpenClaw AI agent codebase using Rigour. 2,080 violations found across 2,094 files including 520 oversized files, 1,819 complexity violations, and 7 prototype pollution security vectors.",
     author: {
         "@type": "Person",
-        name: "Ashutosh Kumar",
+        name: "Ashutosh Singh",
         url: "https://rigour.run",
         jobTitle: "Founder & CEO",
         worksFor: {
@@ -166,7 +164,7 @@ const faqJsonLd = {
             name: "How can I run a Rigour audit on my own codebase?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "Install Rigour CLI with 'npx @rigour-labs/cli init' then run 'npx @rigour-labs/cli check'. It's free, open source, MIT licensed, and runs 100% locally with zero telemetry.",
+                text: "On a branch with work on it, run 'npx @rigour-labs/cli review --base origin/main'. It changes nothing in your repository. Rigour is free, open source and MIT licensed; the checks run on your machine and telemetry is off unless you opt in.",
             },
         },
         {

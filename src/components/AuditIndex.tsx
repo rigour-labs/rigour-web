@@ -61,7 +61,7 @@ export function AuditIndex() {
                 </h1>
 
                 <p className="text-lg text-zinc-400 leading-relaxed max-w-3xl">
-                    We run Rigour against the most popular AI-generated codebases and publish the full results.
+                    We run Rigour against open-source AI-generated codebases and publish the full results.
                     Every audit is reproducible — run the same command on the same repo and get the same score.
                 </p>
             </motion.header>

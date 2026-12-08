@@ -60,7 +60,7 @@ const functions = [
       },
       {
         rmf: "MAP 3 — AI-specific risks identification",
-        rigour: "AI-Native Gates detect risks unique to AI-generated code: hallucinated imports (packages that don't exist in the dependency manifest), floating promises, unsafe async patterns, and context window degradation artifacts — across 6 languages.",
+        rigour: "AI-Native Gates detect risks unique to AI-generated code: hallucinated imports (packages that don't exist in the dependency manifest), floating promises, unsafe async patterns, and context window degradation artifacts — in JavaScript/TypeScript, Python, Go, Ruby, C#, Java, Kotlin and Rust.",
       },
       {
         rmf: "MAP 5 — Impact characterization",
@@ -108,7 +108,7 @@ const functions = [
     mappings: [
       {
         rmf: "MANAGE 1 — AI risks managed through response plans",
-        rigour: "Supervised Mode (rigour run-supervised) creates bounded retry loops: run command → check gates → generate fix packet → retry. Max retries prevent infinite loops. Checkpoint Supervision monitors long-running agents with quality thresholds and drift detection.",
+        rigour: "Supervised Mode (rigour run) creates bounded retry loops: run command → check gates → generate fix packet → retry. Max retries prevent infinite loops. Checkpoint Supervision monitors long-running agents with quality thresholds and drift detection.",
       },
       {
         rmf: "MANAGE 2 — AI risk response strategies",
@@ -260,10 +260,10 @@ export default function NistAiRmfPage() {
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6">
               <h3 className="text-lg font-bold text-foreground mb-3">Architecture</h3>
               <ul className="space-y-2 text-sm text-zinc-400">
-                <li><span className="text-zinc-300 font-bold">Runtime:</span> 100% local — zero telemetry, no external API calls</li>
-                <li><span className="text-zinc-300 font-bold">Integration:</span> MCP (Model Context Protocol), CLI, GitHub App</li>
-                <li><span className="text-zinc-300 font-bold">Languages:</span> TypeScript, JavaScript, Python, Go, Rust, Java, C#, C/C++, PHP, Swift, Kotlin</li>
-                <li><span className="text-zinc-300 font-bold">Analysis:</span> Tree-sitter AST parsing — no regex pattern matching</li>
+                <li><span className="text-zinc-300 font-bold">Runtime:</span> checks run locally; code leaves only for a model you choose; telemetry is opt-in</li>
+                <li><span className="text-zinc-300 font-bold">Integration:</span> MCP (Model Context Protocol), CLI, GitHub Action</li>
+                <li><span className="text-zinc-300 font-bold">Languages:</span> JavaScript/TypeScript, Python, Go, Ruby, C#, Java, Kotlin, Rust</li>
+                <li><span className="text-zinc-300 font-bold">Analysis:</span> Tree-sitter AST parsing</li>
               </ul>
             </div>
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6">
@@ -284,7 +284,7 @@ export default function NistAiRmfPage() {
             Get Started
           </h2>
           <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-            Rigour is open-source and free. Install it in your project and run your first quality gate check in under 60 seconds.
+            Rigour is open-source and free. Install it in your project and run your first quality gate check.
           </p>
           <div className="bg-zinc-950 rounded-xl p-4 max-w-md mx-auto mb-8 border border-zinc-800">
             <code className="text-sm text-zinc-300 font-mono">
@@ -300,7 +300,7 @@ export default function NistAiRmfPage() {
               GitHub Repository
             </Link>
             <Link
-              href="https://docs.rigour.run"
+              href="https://github.com/rigour-labs/rigour/tree/main/docs"
               target="_blank"
               className="border border-zinc-700 text-zinc-300 px-6 py-2.5 rounded-xl text-sm font-bold uppercase tracking-widest hover:border-zinc-500 transition-colors"
             >

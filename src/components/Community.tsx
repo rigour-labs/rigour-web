@@ -17,11 +17,11 @@ export const Community = () => {
                 >
                     <h2 className="text-3xl md:text-5xl font-bold font-outfit mb-6">
                         Open source.<br />
-                        <span className="text-zinc-500">No signup. No telemetry.</span>
+                        <span className="text-zinc-500">No signup. Telemetry only if you opt in.</span>
                     </h2>
                     <p className="text-lg text-zinc-400 mb-10 max-w-xl mx-auto leading-relaxed">
-                        Your code never leaves your machine. MIT licensed. Built by engineers who believe
-                        governance should be a feature, not a product.
+                        The checks run on your machine; code leaves only for a model you choose.
+                        Team memory lives in your own Postgres. MIT licensed.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
@@ -34,7 +34,7 @@ export const Community = () => {
                             <Github className="w-4 h-4" /> Star on GitHub <Star className="w-3.5 h-3.5" />
                         </Link>
                         <Link
-                            href="https://docs.rigour.run"
+                            href="https://github.com/rigour-labs/rigour/tree/main/docs"
                             target="_blank"
                             onClick={() => track('cta_docs', { location: 'community' })}
                             className="px-8 py-3 border border-zinc-700 rounded-xl font-semibold flex items-center gap-2 hover:bg-white/5 transition-colors text-zinc-300"
@@ -46,9 +46,9 @@ export const Community = () => {
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         {[
                             { value: "MIT", label: "License" },
-                            { value: "100%", label: "Local" },
-                            { value: "29+", label: "DLP Patterns" },
-                            { value: "6", label: "Languages" },
+                            { value: "7.3.0", label: "Current Version" },
+                            { value: "3", label: "Cited Items per File, Max" },
+                            { value: "3", label: "Claude Code, Cursor, Codex" },
                         ].map((stat) => (
                             <div key={stat.label}>
                                 <div className="text-2xl font-bold font-outfit gradient-text">{stat.value}</div>

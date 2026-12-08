@@ -2,13 +2,13 @@
 
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { Terminal, Shield, Lock, Play, ArrowRight } from "lucide-react";
+import { Terminal, Shield, Scale, Play, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { track } from "@vercel/analytics";
 
 export const BentoHero = () => {
-    const [version, setVersion] = useState("v4.2");
+    const [version, setVersion] = useState("v7.3.0");
 
     useEffect(() => {
         fetch("https://registry.npmjs.org/@rigour-labs/cli/latest")
@@ -32,7 +32,7 @@ export const BentoHero = () => {
                     className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-medium tracking-wide mb-8"
                 >
                     <Shield className="w-3.5 h-3.5" />
-                    Rigour {version} — DLP + Governance + Quality Gates
+                    Rigour {version} — PR review as a GitHub Action, in one command
                 </motion.div>
 
                 <motion.h1
@@ -41,8 +41,8 @@ export const BentoHero = () => {
                     transition={{ duration: 0.5, delay: 0.1 }}
                     className="text-5xl md:text-7xl font-bold font-outfit leading-[1.1] mb-6"
                 >
-                    AI Agent Governance.<br />
-                    <span className="gradient-text text-glow">One command.</span>
+                    Brief your coding agent<br />
+                    <span className="gradient-text text-glow">before it edits.</span>
                 </motion.h1>
 
                 <motion.p
@@ -51,8 +51,9 @@ export const BentoHero = () => {
                     transition={{ duration: 0.5, delay: 0.2 }}
                     className="max-w-2xl mx-auto text-lg text-zinc-400 leading-relaxed mb-10"
                 >
-                    Block credential leaks before they happen. Enforce quality gates on every file write.
-                    Control what agents remember. Works with <strong className="text-zinc-200">Claude, Cursor, Cline, Windsurf, and Copilot</strong>.
+                    Rigour briefs your coding agent before it edits, using your team&apos;s own review history:
+                    up to three items for that file, from your repository&apos;s rules and lessons from past reviews,
+                    each with its source. Works with <strong className="text-zinc-200">Claude Code, Cursor and Codex</strong>.
                 </motion.p>
 
                 <motion.div
@@ -70,7 +71,7 @@ export const BentoHero = () => {
                         Watch 30s Demo
                     </Link>
                     <Link
-                        href="https://docs.rigour.run"
+                        href="https://github.com/rigour-labs/rigour/blob/main/docs/QUICK_START.md"
                         target="_blank"
                         onClick={() => track('cta_get_started', { location: 'hero' })}
                         className="px-8 py-3.5 bg-accent text-white rounded-2xl font-semibold text-lg flex items-center gap-2 hover:bg-accent-bright transition-colors"
@@ -94,7 +95,7 @@ export const BentoHero = () => {
                     className="flex flex-wrap justify-center gap-3"
                 >
                     <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-accent/5 border border-accent/10 text-accent/80 text-xs font-medium">
-                        <Lock className="w-3 h-3" /> Zero Telemetry
+                        <Scale className="w-3 h-3" /> MIT Licensed
                     </span>
                     <a
                         href="https://registry.modelcontextprotocol.io/v0.1/servers?search=rigour"
@@ -108,7 +109,7 @@ export const BentoHero = () => {
                         target="_blank"
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-accent/5 border border-accent/10 text-accent/80 text-xs font-medium hover:bg-accent/10 transition-colors"
                     >
-                        Peer-Reviewed Whitepaper
+                        Whitepaper (preprint)
                     </a>
                 </motion.div>
             </div>
@@ -123,16 +124,16 @@ export const BentoHero = () => {
                 <div className="bento-card p-4 flex items-center justify-between font-mono text-sm">
                     <div className="flex items-center gap-3">
                         <span className="text-accent">$</span>
-                        <span className="text-zinc-300">npx @rigour-labs/cli init</span>
+                        <span className="text-zinc-300">npx @rigour-labs/cli review --base origin/main</span>
                     </div>
-                    <span className="text-zinc-600 text-xs hidden sm:inline">npm / pnpm / yarn</span>
+                    <span className="text-zinc-600 text-xs hidden sm:inline">try it, changes nothing</span>
                 </div>
                 <div className="bento-card p-4 flex items-center justify-between font-mono text-sm">
                     <div className="flex items-center gap-3">
                         <span className="text-accent">$</span>
-                        <span className="text-zinc-300">brew tap rigour-labs/tap && brew install rigour</span>
+                        <span className="text-zinc-300">rigour setup --github --open-pr</span>
                     </div>
-                    <span className="text-zinc-600 text-xs hidden sm:inline">homebrew</span>
+                    <span className="text-zinc-600 text-xs hidden sm:inline">PR review, new in 7.3.0</span>
                 </div>
             </motion.div>
 

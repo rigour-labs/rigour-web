@@ -7,11 +7,10 @@ import { boltDiyAudit } from "@/lib/audits/bolt-diy";
 export const metadata: Metadata = {
     title: "bolt.diy Audit — 268 Violations, Score Zero | Rigour Labs",
     description:
-        "We ran Rigour quality gates against bolt.diy, Stackblitz's open-source AI IDE with 15K+ GitHub stars. 268 violations. Score: 0/100. Full interactive audit report.",
+        "We ran Rigour quality gates against bolt.diy, an open-source AI IDE. 268 violations. Score: 0/100. Full interactive audit report.",
     keywords: [
         "bolt.diy audit",
         "bolt.diy code quality",
-        "Stackblitz bolt",
         "AI IDE code review",
         "vibe coding",
         "AI code quality audit",
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
         "agentic engineering",
         "AI technical debt",
     ],
-    authors: [{ name: "Ashutosh Kumar", url: "https://rigour.run" }],
+    authors: [{ name: "Ashutosh Singh", url: "https://rigour.run" }],
     creator: "Rigour Labs",
     publisher: "Rigour Labs",
     alternates: {
@@ -31,13 +30,13 @@ export const metadata: Metadata = {
     openGraph: {
         title: "bolt.diy Audit: 268 Violations. Score: Zero.",
         description:
-            "We ran Rigour quality gates against bolt.diy, Stackblitz's open-source AI IDE. 268 violations across 365 files. Full interactive report.",
+            "We ran Rigour quality gates against bolt.diy, an open-source AI IDE. 268 violations across 365 files. Full interactive report.",
         url: "https://rigour.run/audits/bolt-diy",
         siteName: "Rigour Labs",
         locale: "en_US",
         type: "article",
         publishedTime: "2026-02-17T00:00:00.000Z",
-        authors: ["Ashutosh Kumar"],
+        authors: ["Ashutosh Singh"],
         tags: ["bolt.diy", "code quality", "AI IDE", "vibe coding", "security audit"],
     },
     twitter: {
@@ -46,7 +45,7 @@ export const metadata: Metadata = {
         creator: "@rigour_labs",
         title: "bolt.diy Audit: 268 Violations. Score: Zero.",
         description:
-            "We ran quality gates against bolt.diy, Stackblitz's AI IDE. 268 violations. Full interactive report.",
+            "We ran quality gates against bolt.diy, an open-source AI IDE. 268 violations. Full interactive report.",
     },
     robots: {
         index: true,
@@ -66,10 +65,10 @@ const articleJsonLd = {
     "@type": "TechArticle",
     headline: "bolt.diy Audit: 268 Violations, Score Zero — Full Quality Gate Report",
     description:
-        "A comprehensive quality gate audit of bolt.diy (Stackblitz's open-source AI IDE) using Rigour. 268 violations found across 365 files including 24 oversized files, 189 complexity violations, and 3 security concerns.",
+        "A comprehensive quality gate audit of bolt.diy (an open-source AI IDE) using Rigour. 268 violations found across 365 files including 24 oversized files, 189 complexity violations, and 3 security concerns.",
     author: {
         "@type": "Person",
-        name: "Ashutosh Kumar",
+        name: "Ashutosh Singh",
         url: "https://rigour.run",
         jobTitle: "Founder & CEO",
         worksFor: {
@@ -95,7 +94,7 @@ const articleJsonLd = {
         name: "bolt.diy",
         applicationCategory: "DeveloperApplication",
     },
-    keywords: "bolt.diy, code quality audit, AI IDE, vibe coding, Stackblitz",
+    keywords: "bolt.diy, code quality audit, AI IDE, vibe coding",
     articleSection: "Audit Reports",
     wordCount: 1800,
     proficiencyLevel: "Expert",

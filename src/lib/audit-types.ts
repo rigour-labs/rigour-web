@@ -27,7 +27,7 @@ export interface AuditData {
     // Identity
     slug: string;
     projectName: string;
-    projectTagline: string; // e.g. "180K Stars" or "Stackblitz's AI IDE"
+    projectTagline: string; // e.g. "Open-source AI agent."
     githubUrl?: string;
     githubStars?: string;
 

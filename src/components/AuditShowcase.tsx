@@ -20,7 +20,7 @@ export const AuditShowcase = () => {
                     <div className="relative z-10">
                         <p className="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Proof of concept</p>
                         <h2 className="text-3xl md:text-4xl font-bold font-outfit mb-4">
-                            We audited <span className="text-accent">OpenClaw</span> — 180K stars, acqui-hired by OpenAI.
+                            We audited <span className="text-accent">OpenClaw</span> — an open-source AI agent.
                         </h2>
                         <p className="text-zinc-400 max-w-xl mx-auto mb-8">
                             Score: 0/100. 2,080 violations. 7 security vectors. The scan took 3.9 seconds.

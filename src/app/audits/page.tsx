@@ -6,7 +6,7 @@ import { AuditIndex } from "@/components/AuditIndex";
 export const metadata: Metadata = {
     title: "Audits — Rigour Labs Quality Gate Reports",
     description:
-        "Public quality gate audits of popular AI-generated codebases. We run Rigour against the most popular AI agents, IDEs, and vibe-coded projects. See the results.",
+        "Public quality gate audits of open-source AI-generated codebases. We run Rigour against open-source AI agents, IDEs, and vibe-coded projects. See the results.",
     keywords: [
         "code quality audit",
         "AI code audit",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Audits — Rigour Labs Quality Gate Reports",
         description:
-            "Public quality gate audits of popular AI-generated codebases. See how the most popular AI projects score on deterministic quality gates.",
+            "Public quality gate audits of open-source AI-generated codebases. See how open-source AI projects score on deterministic quality gates.",
         url: "https://rigour.run/audits",
         siteName: "Rigour Labs",
         locale: "en_US",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
         creator: "@rigour_labs",
         title: "Audits — Rigour Labs Quality Gate Reports",
         description:
-            "Public quality gate audits of the most popular AI-generated codebases.",
+            "Public quality gate audits of open-source AI-generated codebases.",
     },
     robots: {
         index: true,
@@ -73,7 +73,7 @@ const collectionJsonLd = {
     "@type": "CollectionPage",
     name: "Rigour Labs Quality Audits",
     description:
-        "A collection of public quality gate audits run against popular AI-generated codebases using Rigour deterministic quality gates.",
+        "A collection of public quality gate audits run against open-source AI-generated codebases using Rigour deterministic quality gates.",
     url: "https://rigour.run/audits",
     publisher: {
         "@type": "Organization",

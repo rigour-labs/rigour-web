@@ -3,8 +3,7 @@ import { AuditData } from "../audit-types";
 export const boltDiyAudit: AuditData = {
     slug: "bolt-diy",
     projectName: "bolt.diy",
-    projectTagline: "Stackblitz's Open-Source AI IDE. 15K+ Stars.",
-    githubStars: "15K+",
+    projectTagline: "Open-source AI IDE.",
 
     score: 0,
     totalViolations: 268,
@@ -92,6 +91,6 @@ export const boltDiyAudit: AuditData = {
             "bolt.diy is a fraction of OpenClaw's size — 365 files vs 2,094. But the pattern is identical: AI-generated code that ships fast, passes tests, and accumulates structural debt underneath.",
             "The difference is scale, not kind. bolt.diy has 268 violations in 365 files (0.73 per file). OpenClaw has 2,080 violations in 2,094 files (0.99 per file). Both score zero. Both fail the same gates. The complexity-per-file ratio is remarkably consistent — suggesting this is a systemic property of AI-generated code, not a project-specific failing.",
         ],
-        closingLine: "If both the most popular AI agent and the most popular AI IDE score zero on a quality audit, maybe the problem isn't the projects. Maybe it's the process.",
+        closingLine: "If both an open-source AI agent and an open-source AI IDE score zero on a quality audit, maybe the problem isn't the projects. Maybe it's the process.",
     },
 };
