@@ -151,7 +151,7 @@ export function AuditDashboard({ audit }: { audit: AuditData }) {
                 </h1>
 
                 <p className="text-lg text-zinc-400 leading-relaxed max-w-3xl mb-6">
-                    We pointed Rigour at {audit.projectName} — {audit.projectTagline.toLowerCase().includes("star") ? audit.projectTagline.toLowerCase() : audit.projectTagline}.
+                    We pointed Rigour at {audit.projectName} ({audit.projectTagline.replace(/\.$/, "").toLowerCase()}).
                     {" "}The scan took {audit.scanDuration}. {audit.totalViolations.toLocaleString()} violations across {audit.filesIndexed.toLocaleString()} files.
                 </p>
 

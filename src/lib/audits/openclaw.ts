@@ -3,8 +3,7 @@ import { AuditData } from "../audit-types";
 export const openclawAudit: AuditData = {
     slug: "openclaw",
     projectName: "OpenClaw",
-    projectTagline: "180K Stars. Acqui-hired by OpenAI.",
-    githubStars: "180K",
+    projectTagline: "Open-source AI agent.",
 
     score: 0,
     totalViolations: 2080,
@@ -99,9 +98,9 @@ export const openclawAudit: AuditData = {
     editorial: {
         title: "This Is Not About OpenClaw.",
         paragraphs: [
-            "What Steinberger built solo is extraordinary. And OpenClaw is open source — the code is there for anyone to improve.",
+            "OpenClaw is open source — the code is there for anyone to improve.",
             "This is about a pattern happening everywhere right now. AI coding agents ship code fast. They claim \"done\" while leaving behind complexity violations, God files, abandoned TODOs, and security patterns that would fail any serious code review. Tests might pass. The app might work. But the codebase is accumulating structural debt at a rate no human team can repay.",
         ],
-        closingLine: "If the most popular AI agent in the world — with 180,000 stars and OpenAI's backing — scores zero on a basic quality audit, what does your vibe-coded project look like?",
+        closingLine: "If a codebase of this size scores zero on a basic quality audit, what does your vibe-coded project look like?",
     },
 };
