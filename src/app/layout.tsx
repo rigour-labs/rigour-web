@@ -22,34 +22,27 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", type: "image/png" }],
   },
   title: {
-    default: "Rigour Labs | AI Agent Governance — DLP, Quality Gates & Memory Control",
+    default: "Rigour | Briefs your coding agent before it edits",
     template: "%s | Rigour Labs"
   },
-  description: "Govern every AI coding agent from a single command. Input DLP blocks credential leaks, quality gates enforce standards, memory governance controls what agents remember. Works with Claude, Cursor, Cline, Windsurf, and Copilot. Zero telemetry.",
+  description: "Rigour briefs your coding agent before it edits, using your team's own review history: up to three items per file from your repo rules and past reviews, each with its source. Works with Claude Code, Cursor and Codex. MIT, v7.3.0.",
   keywords: [
-    "AI agent governance",
-    "AI agent DLP",
-    "data loss prevention AI",
-    "credential leak prevention",
-    "AI code quality",
+    "Rigour",
+    "Rigour CLI",
+    "Rigour Labs",
+    "coding agent briefing",
+    "AI code review",
+    "team review history",
+    "pull request review",
+    "GitHub Action code review",
+    "Claude Code",
+    "Cursor",
+    "Codex",
     "MCP server",
     "Model Context Protocol",
-    "quality gates",
-    "AI agent guardrails",
-    "memory governance",
-    "Claude integration",
-    "Cursor integration",
-    "Cline integration",
-    "Windsurf integration",
-    "Copilot governance",
-    "local-first development",
-    "zero telemetry",
-    "Rigour Labs",
-    "Rigour CLI",
-    "AI drift detection",
-    "OWASP LLM Top 10",
-    "HIPAA AI compliance",
-    "SOC2 AI governance"
+    "PostgreSQL team memory",
+    "open source",
+    "MIT"
   ],
   authors: [{ name: "Rigour Labs", url: "https://rigour.run" }],
   creator: "Rigour Labs",
@@ -63,8 +56,8 @@ export const metadata: Metadata = {
     canonical: "https://rigour.run",
   },
   openGraph: {
-    title: "Rigour Labs | AI Agent Governance — DLP, Quality Gates & Memory Control",
-    description: "Govern every AI coding agent from a single command. Input DLP, quality gates, and memory governance for Claude, Cursor, Cline, Windsurf, and Copilot.",
+    title: "Rigour | Briefs your coding agent before it edits",
+    description: "Before an edit: up to three items for that file from your repo rules and past reviews, each with its source. After merge: later fixes and reverts go to a person to decide what becomes a lesson. Team memory in your own Postgres.",
     url: "https://rigour.run",
     siteName: "Rigour Labs",
     locale: "en_US",
@@ -74,8 +67,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@rigour_labs",
     creator: "@rigour_labs",
-    title: "Rigour Labs | AI Agent Governance — DLP + Quality Gates + Memory Control",
-    description: "Govern every AI coding agent. DLP blocks credential leaks, quality gates enforce standards, memory governance controls persistence. Zero telemetry.",
+    title: "Rigour | Briefs your coding agent before it edits",
+    description: "Before an edit: up to three cited items for that file from your team's rules and past reviews. New in 7.3.0: PR review as a GitHub Action in one command. MIT.",
   },
   robots: {
     index: true,
@@ -130,7 +123,7 @@ export default function RootLayout({
                 "https://twitter.com/rigour_labs",
                 "https://www.npmjs.com/package/@rigour-labs/cli"
               ],
-              "description": "AI Agent Governance — Input DLP, Quality Gates, and Memory Control for every coding agent. Zero telemetry.",
+              "description": "Rigour briefs your coding agent before it edits, using your team's own review history.",
               "foundingDate": "2025",
               "contactPoint": {
                 "@type": "ContactPoint",
@@ -148,7 +141,7 @@ export default function RootLayout({
               "@type": "WebSite",
               "name": "Rigour Labs",
               "url": "https://rigour.run",
-              "description": "AI Agent Governance — DLP, Quality Gates, and Memory Control for Claude, Cursor, Cline, Windsurf, and Copilot"
+              "description": "Rigour briefs your coding agent before it edits, using your team's own review history. Works with Claude Code, Cursor and Codex."
             })
           }}
         />
@@ -166,34 +159,26 @@ export default function RootLayout({
                 "price": "0",
                 "priceCurrency": "USD"
               },
-              "description": "AI Agent Governance toolkit with Input DLP (29 credential patterns), real-time quality gates, and memory governance. Works with Claude, Cursor, Cline, Windsurf, and Copilot. Zero telemetry.",
-              "softwareVersion": "4.2",
-              "url": "https://www.npmjs.com/package/@rigour-labs/cli",
+              "description": "Rigour briefs your coding agent before it edits, using your team's own review history: up to three items per file from repo rules and lessons from past reviews, each with its source. Works with Claude Code, Cursor and Codex.",
+              "softwareVersion": "7.3.0",
+              "license": "https://opensource.org/licenses/MIT",
+              "url": "https://github.com/rigour-labs/rigour",
               "downloadUrl": "https://www.npmjs.com/package/@rigour-labs/cli",
               "author": {
                 "@type": "Organization",
                 "name": "Rigour Labs",
                 "url": "https://rigour.run"
               },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "5",
-                "ratingCount": "50"
-              },
               "featureList": [
-                "Input DLP — 29 credential patterns with entropy detection",
-                "Memory Governance — block native agent memory writes",
-                "Skills Governance — control agent rules and skills paths",
-                "Real-Time Hooks — fire on every file write",
-                "Quality Gates — deterministic PASS/FAIL enforcement",
-                "Deep Analysis — LLM-powered across 40+ categories",
-                "Multi-Agent Governance — scope conflict detection",
-                "MCP Native Integration",
-                "Zero Telemetry — 100% local",
-                "OWASP LLM Top 10 — 10/10 coverage"
+                "Briefing before an edit: up to three items per file, each with its source",
+                "Lessons from your team's past reviews and your repository's own rules",
+                "After merge: later fixes on the same lines and reverts shown to a person to decide",
+                "Team memory in your own PostgreSQL database",
+                "PR review as a GitHub Action with one command (rigour setup --github --open-pr)",
+                "Works with Claude Code, Cursor and Codex",
+                "MIT licensed"
               ],
-              "softwareRequirements": "Node.js 18+",
-              "programmingLanguage": ["TypeScript", "JavaScript", "Python", "Go", "Rust", "Java"]
+              "softwareRequirements": "Node.js 22.13+"
             })
           }}
         />
@@ -206,26 +191,26 @@ export default function RootLayout({
               "mainEntity": [
                 {
                   "@type": "Question",
-                  "name": "What is Rigour Labs?",
+                  "name": "What is Rigour?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Rigour Labs provides AI Agent Governance — a three-layer protection system with Input DLP (blocks credential leaks with 29 patterns), Quality Gates (deterministic PASS/FAIL on every file write), and Memory Governance (controls what AI agents remember). It works with Claude, Cursor, Cline, Windsurf, and Copilot."
+                    "text": "Rigour briefs your coding agent before it edits, using your team's own review history. Before an edit it gives the agent up to three items for that file, from your repository's rules and lessons from past reviews, each with its source. It is open source under the MIT license; the current version is 7.3.0."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "What is AI Agent DLP?",
+                  "name": "How does Rigour learn from past reviews?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "AI Agent DLP (Data Loss Prevention) scans every input to AI coding agents for credentials — AWS keys, API tokens, database URLs, private keys, and more. Rigour's DLP includes 29 patterns, Shannon entropy detection for encoded secrets, and unicode normalization to defeat zero-width character bypasses."
+                    "text": "After a merge, a later fix on the same lines or a revert is brought to a person as evidence. That person decides what becomes a lesson; nothing is promoted on its own."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "How does Memory Governance work?",
+                  "name": "Where does team memory live?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Memory Governance blocks AI agents from writing to native memory files like .cursorrules, CLAUDE.md, and .clinerules. All persistence is forced through governed channels with DLP scanning. Skills governance controls agent rules paths separately. Both are configurable via rigour.yml."
+                    "text": "Lessons are kept on each machine by default. With a team database, they live in your own PostgreSQL database and reach teammates after someone approves them. Only lessons from the team's own repositories are sent."
                   }
                 },
                 {
@@ -233,15 +218,15 @@ export default function RootLayout({
                   "name": "Does Rigour send my code to external servers?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Rigour is 100% local-first with zero telemetry. Your code never leaves your machine. All DLP scanning, quality gates, and governance enforcement happens locally. Install with: npx @rigour-labs/cli init"
+                    "text": "The checks run on your machine. Code leaves only for a model you choose: your agent's own CLI for the reviewer, or a provider you give a key to. Telemetry is off unless you opt in, and never includes code."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "Which AI coding agents does Rigour support?",
+                  "name": "Which coding agents does Rigour work with?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Rigour supports all major AI coding agents: Claude (Claude Code, Claude Desktop), Cursor, Cline, Windsurf, and GitHub Copilot. It integrates via real-time hooks and the Model Context Protocol (MCP). One command sets up DLP, hooks, and governance for all agents."
+                    "text": "Claude Code, Cursor and Codex. Try it on a branch with: npx @rigour-labs/cli review --base origin/main. New in 7.3.0: PR review as a GitHub Action with one command, rigour setup --github --open-pr."
                   }
                 }
               ]

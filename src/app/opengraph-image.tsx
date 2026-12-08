@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
 
-export const alt = 'Rigour Labs - AI Agent Governance: DLP, Quality Gates & Memory Control'
+export const alt = "Rigour: briefs your coding agent before it edits, using your team's own review history"
 export const size = {
   width: 1200,
   height: 630,
@@ -74,7 +74,7 @@ export default async function Image() {
                 textTransform: 'uppercase',
               }}
             >
-              DLP • Quality Gates • Memory Governance
+              Open source • MIT • v7.3.0
             </span>
           </div>
 
@@ -125,7 +125,7 @@ export default async function Image() {
               marginBottom: '16px',
             }}
           >
-            AI Agent Governance
+            Brief your coding agent
           </h1>
           <h2
             style={{
@@ -138,7 +138,7 @@ export default async function Image() {
               marginBottom: '32px',
             }}
           >
-            One Command. Every Agent.
+            before it edits.
           </h2>
 
           {/* Description */}
@@ -152,7 +152,7 @@ export default async function Image() {
               margin: 0,
             }}
           >
-            Block credential leaks. Enforce quality gates. Control agent memory. Zero telemetry.
+            Up to three items per file from your team&apos;s own review history, each with its source. Works with Claude Code, Cursor and Codex.
           </p>
 
           {/* Features */}
@@ -163,7 +163,7 @@ export default async function Image() {
               marginTop: '48px',
             }}
           >
-            {['Input DLP', 'Memory Governance', 'Real-Time Hooks', 'Zero Telemetry'].map((feature) => (
+            {['Brief before the edit', 'Learn from outcomes', 'Your own Postgres', 'PR review Action'].map((feature) => (
               <div
                 key={feature}
                 style={{

@@ -62,7 +62,7 @@ export const Hero = () => {
                     className="flex flex-col sm:flex-row items-center gap-4 mb-16"
                 >
                     <Link
-                        href="https://docs.rigour.run"
+                        href="https://github.com/rigour-labs/rigour/tree/main/docs"
                         target="_blank"
                         onClick={() => track('cta_get_started', { location: 'hero' })}
                         className="w-full sm:w-auto px-8 py-4 bg-accent text-background rounded-2xl font-bold text-lg flex items-center justify-center gap-2 hover:scale-105 transition-transform"

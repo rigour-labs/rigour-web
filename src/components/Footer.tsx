@@ -25,7 +25,7 @@ export const Footer = () => {
                         </span>
                     </Link>
                     <p className="text-zinc-500 max-w-sm leading-relaxed mb-6 text-sm">
-                        AI Agent Governance. DLP, quality gates, and memory control. Zero telemetry.
+                        Rigour briefs your coding agent before it edits, using your team&apos;s own review history. MIT licensed.
                     </p>
                     <div className="flex gap-3">
                         <Link href="https://github.com/rigour-labs" onClick={() => track('social_click', { platform: 'github', location: 'footer' })} className="p-2 border border-zinc-800 rounded-lg text-zinc-500 hover:text-accent hover:border-accent/30 transition-all">
@@ -41,7 +41,7 @@ export const Footer = () => {
                     <h4 className="text-xs font-medium text-zinc-500 uppercase tracking-wider mb-5">Product</h4>
                     <ul className="space-y-3">
                         <li><Link href="https://github.com/rigour-labs/rigour" onClick={() => track('footer_click', { item: 'open_source' })} className="text-zinc-400 hover:text-accent transition-colors text-sm" target="_blank">GitHub</Link></li>
-                        <li><Link href="https://docs.rigour.run" onClick={() => track('footer_click', { item: 'documentation' })} className="text-zinc-400 hover:text-accent transition-colors text-sm" target="_blank">Documentation</Link></li>
+                        <li><Link href="https://github.com/rigour-labs/rigour/tree/main/docs" onClick={() => track('footer_click', { item: 'documentation' })} className="text-zinc-400 hover:text-accent transition-colors text-sm" target="_blank">Documentation</Link></li>
                         <li><Link href="/audits" onClick={() => track('footer_click', { item: 'audits' })} className="text-zinc-400 hover:text-accent transition-colors text-sm">Audits</Link></li>
                         <li><Link href="/nist-ai-rmf" onClick={() => track('footer_click', { item: 'nist_ai_rmf' })} className="text-zinc-400 hover:text-accent transition-colors text-sm">NIST AI RMF</Link></li>
                     </ul>
@@ -65,7 +65,7 @@ export const Footer = () => {
 
             <div className="max-w-6xl mx-auto mt-12 pt-6 border-t border-zinc-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-zinc-600">
                 <span>&copy; 2026 Rigour Labs</span>
-                <span className="text-accent/40">Govern every agent.</span>
+                <span className="text-accent/40">Your team&apos;s review history, before every edit.</span>
             </div>
         </footer>
     );

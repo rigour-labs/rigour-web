@@ -260,7 +260,7 @@ export default function NistAiRmfPage() {
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6">
               <h3 className="text-lg font-bold text-foreground mb-3">Architecture</h3>
               <ul className="space-y-2 text-sm text-zinc-400">
-                <li><span className="text-zinc-300 font-bold">Runtime:</span> 100% local — zero telemetry, no external API calls</li>
+                <li><span className="text-zinc-300 font-bold">Runtime:</span> checks run locally; code leaves only for a model you choose; telemetry is opt-in</li>
                 <li><span className="text-zinc-300 font-bold">Integration:</span> MCP (Model Context Protocol), CLI, GitHub App</li>
                 <li><span className="text-zinc-300 font-bold">Languages:</span> TypeScript, JavaScript, Python, Go, Rust, Java, C#, C/C++, PHP, Swift, Kotlin</li>
                 <li><span className="text-zinc-300 font-bold">Analysis:</span> Tree-sitter AST parsing — no regex pattern matching</li>
@@ -300,7 +300,7 @@ export default function NistAiRmfPage() {
               GitHub Repository
             </Link>
             <Link
-              href="https://docs.rigour.run"
+              href="https://github.com/rigour-labs/rigour/tree/main/docs"
               target="_blank"
               className="border border-zinc-700 text-zinc-300 px-6 py-2.5 rounded-xl text-sm font-bold uppercase tracking-widest hover:border-zinc-500 transition-colors"
             >

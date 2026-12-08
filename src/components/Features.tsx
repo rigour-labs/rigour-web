@@ -6,35 +6,35 @@ import { Shield, Brain, Lock, Zap, Users, Building2 } from "lucide-react";
 
 const pillars = [
     {
-        icon: Shield,
-        title: "Input DLP",
-        subtitle: "Block credential leaks",
-        description: "29 patterns scan every agent input for AWS keys, API tokens, database URLs, private keys, and more. Shannon entropy detection catches encoded secrets. Unicode normalization defeats zero-width character bypasses.",
-        details: ["29 credential patterns", "Entropy detection", "Anti-evasion hardening", "OWASP LLM 10/10"],
+        icon: Brain,
+        title: "Brief before the edit",
+        subtitle: "Your team's word on each file",
+        description: "Before an agent edits a file, Rigour tells it what your team asks of that file: the rules your repository wrote for it and the lessons learned in past reviews. Up to three items, each with its source. Nothing when nothing applies.",
+        details: ["Up to three items per file", "Each item cited to its source", "Repo rules and review lessons", "Claude Code hooks or MCP"],
         color: "from-indigo-500/20 to-purple-500/10",
     },
     {
-        icon: Brain,
-        title: "Quality Gates",
-        subtitle: "Enforce standards on every write",
-        description: "Real-time hooks fire on every file write across all agents. Deterministic PASS/FAIL gates for file size, complexity, security patterns, hallucinated imports, and AI drift. Deep LLM analysis across 40+ categories.",
-        details: ["Real-time hooks", "AST-level analysis", "Drift detection", "6 languages"],
+        icon: Shield,
+        title: "Learn from outcomes",
+        subtitle: "A person decides what becomes a lesson",
+        description: "After a merge, a later fix on the same lines or a revert is brought to a person as evidence. They decide what becomes a lesson; nothing is promoted on its own. What the team keeps goes into the next briefing and the next review.",
+        details: ["Later fixes on the same lines", "Reverts", "Shown to a person to decide", "Never promoted on its own"],
         color: "from-violet-500/20 to-fuchsia-500/10",
     },
     {
         icon: Lock,
-        title: "Memory Governance",
-        subtitle: "Control what agents remember",
-        description: "Block writes to native agent memory files (.cursorrules, CLAUDE.md, .clinerules). Force all persistence through governed channels with DLP scanning. Separate memory and skills enforcement with granular overrides.",
-        details: ["Memory path blocking", "Skills governance", "DLP on recall", "Configurable via YAML"],
+        title: "Team memory",
+        subtitle: "In your own Postgres",
+        description: "Lessons live on each machine by default. Point Rigour at your own PostgreSQL database and lessons one person's agent learns reach the whole team, after someone approves them.",
+        details: ["Your own PostgreSQL", "Approval before sharing", "Only your team's repositories", "Optional: local by default"],
         color: "from-purple-500/20 to-pink-500/10",
     },
 ];
 
 const extras = [
-    { icon: Zap, label: "Real-time hooks for Claude, Cursor, Cline, Windsurf, Copilot" },
-    { icon: Users, label: "Multi-agent governance with scope conflict detection" },
-    { icon: Building2, label: "Industry presets for HIPAA, SOC2, FedRAMP compliance" },
+    { icon: Zap, label: "New in 7.3.0: PR review as a GitHub Action, one command" },
+    { icon: Users, label: "Works with Claude Code, Cursor and Codex" },
+    { icon: Building2, label: "MIT licensed, open source" },
 ];
 
 export const Features = () => {
@@ -47,9 +47,9 @@ export const Features = () => {
                     viewport={{ once: true }}
                     className="text-center mb-16"
                 >
-                    <h2 className="text-3xl md:text-5xl font-bold font-outfit mb-4">Three layers of protection.</h2>
+                    <h2 className="text-3xl md:text-5xl font-bold font-outfit mb-4">Your team&apos;s review history, before every edit.</h2>
                     <p className="text-zinc-400 text-lg max-w-2xl mx-auto">
-                        Every agent interaction passes through DLP, quality gates, and governance — before a single line ships.
+                        What your reviewers already said reaches the agent before it writes, and what happens after the merge decides what it learns next.
                     </p>
                 </motion.div>
 

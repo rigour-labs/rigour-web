@@ -100,7 +100,7 @@ export const RegulatedIndustries = () => {
 
                 <div className="text-center mt-12">
                     <Link
-                        href="https://docs.rigour.run/concepts/industry-presets"
+                        href="https://github.com/rigour-labs/rigour/tree/main/docs"
                         className="inline-flex items-center gap-2 text-sm font-bold text-zinc-400 hover:text-accent transition-colors uppercase tracking-widest"
                     >
                         View Compliance Documentation <ArrowRight className="w-4 h-4" />

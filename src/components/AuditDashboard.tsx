@@ -343,13 +343,12 @@ export function AuditDashboard({ audit }: { audit: AuditData }) {
                     Try It On Your Repo.
                 </h2>
                 <p className="text-zinc-400 mb-8 max-w-lg mx-auto">
-                    Rigour is open source, local-first, and runs in under 4 seconds.
-                    Zero cloud. Zero telemetry. MIT licensed.
+                    Rigour is open source and MIT licensed. The checks run on your machine;
+                    telemetry is off unless you opt in.
                 </p>
 
                 <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4 max-w-md mx-auto mb-8 font-mono text-sm text-left">
-                    <div className="text-zinc-500 mb-1">$ npx @rigour-labs/cli init</div>
-                    <div className="text-accent">$ npx @rigour-labs/cli check</div>
+                    <div className="text-accent">$ npx @rigour-labs/cli review --base origin/main</div>
                 </div>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -362,7 +361,7 @@ export function AuditDashboard({ audit }: { audit: AuditData }) {
                         <Terminal className="w-4 h-4" /> View on GitHub
                     </Link>
                     <Link
-                        href="https://docs.rigour.run"
+                        href="https://github.com/rigour-labs/rigour/tree/main/docs"
                         target="_blank"
                         onClick={() => track("cta_docs", { location: `audit_${audit.slug}` })}
                         className="px-8 py-3 border border-zinc-800 rounded-xl font-black uppercase tracking-widest text-xs flex items-center gap-2 hover:bg-white/5 transition-colors"

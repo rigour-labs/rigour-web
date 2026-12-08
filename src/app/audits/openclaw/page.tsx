@@ -166,7 +166,7 @@ const faqJsonLd = {
             name: "How can I run a Rigour audit on my own codebase?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "Install Rigour CLI with 'npx @rigour-labs/cli init' then run 'npx @rigour-labs/cli check'. It's free, open source, MIT licensed, and runs 100% locally with zero telemetry.",
+                text: "On a branch with work on it, run 'npx @rigour-labs/cli review --base origin/main'. It changes nothing in your repository. Rigour is free, open source and MIT licensed; the checks run on your machine and telemetry is off unless you opt in.",
             },
         },
         {
