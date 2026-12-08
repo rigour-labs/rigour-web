@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         "agentic engineering",
         "AI technical debt",
     ],
-    authors: [{ name: "Ashutosh Kumar", url: "https://rigour.run" }],
+    authors: [{ name: "Ashutosh Singh", url: "https://rigour.run" }],
     creator: "Rigour Labs",
     publisher: "Rigour Labs",
     alternates: {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         locale: "en_US",
         type: "article",
         publishedTime: "2026-02-17T00:00:00.000Z",
-        authors: ["Ashutosh Kumar"],
+        authors: ["Ashutosh Singh"],
         tags: [
             "OpenClaw",
             "code quality",
@@ -80,7 +80,7 @@ const articleJsonLd = {
         "A comprehensive quality gate audit of the OpenClaw AI agent codebase using Rigour. 2,080 violations found across 2,094 files including 520 oversized files, 1,819 complexity violations, and 7 prototype pollution security vectors.",
     author: {
         "@type": "Person",
-        name: "Ashutosh Kumar",
+        name: "Ashutosh Singh",
         url: "https://rigour.run",
         jobTitle: "Founder & CEO",
         worksFor: {

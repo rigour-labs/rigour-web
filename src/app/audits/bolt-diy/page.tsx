@@ -21,7 +21,7 @@ export const metadata: Metadata = {
         "agentic engineering",
         "AI technical debt",
     ],
-    authors: [{ name: "Ashutosh Kumar", url: "https://rigour.run" }],
+    authors: [{ name: "Ashutosh Singh", url: "https://rigour.run" }],
     creator: "Rigour Labs",
     publisher: "Rigour Labs",
     alternates: {
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         locale: "en_US",
         type: "article",
         publishedTime: "2026-02-17T00:00:00.000Z",
-        authors: ["Ashutosh Kumar"],
+        authors: ["Ashutosh Singh"],
         tags: ["bolt.diy", "code quality", "AI IDE", "vibe coding", "security audit"],
     },
     twitter: {
@@ -68,7 +68,7 @@ const articleJsonLd = {
         "A comprehensive quality gate audit of bolt.diy (an open-source AI IDE) using Rigour. 268 violations found across 365 files including 24 oversized files, 189 complexity violations, and 3 security concerns.",
     author: {
         "@type": "Person",
-        name: "Ashutosh Kumar",
+        name: "Ashutosh Singh",
         url: "https://rigour.run",
         jobTitle: "Founder & CEO",
         worksFor: {
